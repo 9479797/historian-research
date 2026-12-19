@@ -31,7 +31,7 @@ GitHub Actions [check-upstreams.yml](.github/workflows/check-upstreams.yml) еж
 Для **автоматической синхронизации двух своих репозиториев** на Mac один раз установи пользовательский планировщик (без `sudo`):
 
 ```bash
-cd "$HOME/Мак-Документы/Гитхаб+Клод/historian-research"
+cd "$HOME/ai-workspace/projects/historian-research"
 git pull --ff-only origin main
 bash scripts/install-macos-sync.sh
 ```

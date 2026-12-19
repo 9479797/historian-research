@@ -4,7 +4,7 @@
 set -uo pipefail
 export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 
-BASE="${HOME}/Мак-Документы/Гитхаб+Клод"
+BASE="${HOME}/ai-workspace/projects"
 FAILED=0
 UPDATED=0
 
@@ -91,7 +91,7 @@ sync_one() {
 
 log "=== Старт синхронизации навыков ==="
 sync_one "historian-research" "${BASE}/historian-research"
-sync_one "ex-ussr-kinship-research" "${BASE}/kinship/ex-ussr-kinship-research"
+sync_one "ex-ussr-kinship-research" "${BASE}/ex-ussr-kinship-research"
 log "Готово: обновлено ${UPDATED}, ошибки/пропуски ${FAILED}"
 if [[ "$FAILED" -ne 0 ]]; then
   notify "Проверь журнал обновлений: есть пропущенные репозитории"
